@@ -1,0 +1,9 @@
+{
+  "id": "feishu-web",
+  "channels": ["feishu-web"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

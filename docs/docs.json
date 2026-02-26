@@ -895,6 +895,7 @@
                   "channels/irc",
                   "channels/slack",
                   "channels/feishu",
+                  "channels/feishu-web",
                   "channels/googlechat",
                   "channels/mattermost",
                   "channels/signal",
